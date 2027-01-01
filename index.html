@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZAVILO | Short 3D animated videos for games and brands</title>
+<meta name="description" content="ZAVILO makes short vertical 3D animated videos for Roblox games and small brands. Comedy and story shorts for TikTok, Reels and YouTube Shorts.">
+<style>
+:root{--bg:#07040f;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.12);--txt:#f3eefc;--mut:#b4a9cf;--a:#a56bff;--b:#ff6bd6;--c:#5be3ff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6;overflow-x:hidden}
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden}
+.orb{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;animation:float 16s ease-in-out infinite}
+.o1{width:520px;height:520px;background:var(--a);top:-120px;left:-100px}
+.o2{width:460px;height:460px;background:var(--b);top:30%;right:-140px;animation-delay:-5s}
+.o3{width:420px;height:420px;background:var(--c);bottom:-140px;left:25%;animation-delay:-9s;opacity:.35}
+@keyframes float{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(50px,-40px) scale(1.12)}}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 6vw}
+.logo{font-weight:900;letter-spacing:.18em;font-size:1.25rem;background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav a.btn-s{color:var(--txt);text-decoration:none;border:1px solid var(--line);padding:9px 18px;border-radius:99px;font-size:.92rem;backdrop-filter:blur(8px);transition:.25s}
+nav a.btn-s:hover{border-color:var(--a);box-shadow:0 0 24px rgba(165,107,255,.5)}
+header{text-align:center;padding:9vh 6vw 7vh;max-width:980px;margin:auto}
+.tag{display:inline-block;padding:6px 16px;border:1px solid var(--line);border-radius:99px;color:var(--mut);font-size:.85rem;background:var(--card);margin-bottom:26px;animation:rise .9s both}
+h1{font-size:clamp(2.2rem,6.4vw,4.6rem);line-height:1.08;font-weight:900;animation:rise .9s .1s both}
+h1 span{background:linear-gradient(90deg,var(--a),var(--b),var(--c),var(--a));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 7s linear infinite}
+@keyframes shine{to{background-position:300% 0}}
+header p{color:var(--mut);font-size:1.15rem;max-width:660px;margin:24px auto 34px;animation:rise .9s .2s both}
+.cta{display:inline-block;padding:15px 34px;border-radius:99px;font-weight:700;color:#fff;text-decoration:none;background:linear-gradient(90deg,var(--a),var(--b));box-shadow:0 10px 40px rgba(165,107,255,.45);transition:.25s;animation:rise .9s .3s both,pulse 3.2s 1.5s infinite}
+.cta:hover{transform:translateY(-3px) scale(1.03)}
+@keyframes pulse{0%,100%{box-shadow:0 10px 40px rgba(165,107,255,.45)}50%{box-shadow:0 10px 64px rgba(255,107,214,.65)}}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+section{max-width:1100px;margin:auto;padding:7vh 6vw}
+h2{font-size:clamp(1.6rem,3.6vw,2.4rem);margin-bottom:10px}
+.sub{color:var(--mut);margin-bottom:34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:14px;backdrop-filter:blur(12px);transition:.3s;opacity:0;transform:translateY(34px)}
+.card.in{opacity:1;transform:none;transition:opacity .8s,transform .8s,border-color .3s,box-shadow .3s}
+.card:hover{border-color:var(--a);box-shadow:0 14px 50px rgba(165,107,255,.28)}
+.vid{position:relative;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:#120a22}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.soon{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:radial-gradient(circle at 50% 35%,#3a1d6e,#120a22);color:var(--mut);text-align:center;padding:20px}
+.soon b{color:var(--txt);font-size:1.1rem}
+.card h3{margin:14px 6px 2px;font-size:1.1rem}
+.card p{margin:0 6px 8px;color:var(--mut);font-size:.92rem}
+.steps{counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;counter-increment:s}
+.step::before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--a),var(--b));font-weight:800;margin-bottom:12px}
+.price{text-align:center;padding:26px 18px}
+.price .n{font-size:2.3rem;font-weight:900;background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.price ul{list-style:none;color:var(--mut);font-size:.95rem;margin-top:10px}
+.note{color:var(--mut);font-size:.88rem;margin-top:22px}
+.links{display:flex;flex-wrap:wrap;gap:14px;margin-top:8px}
+.links a{color:var(--txt);text-decoration:none;padding:11px 22px;border:1px solid var(--line);border-radius:99px;background:var(--card);transition:.25s}
+.links a:hover{border-color:var(--c);box-shadow:0 0 22px rgba(91,227,255,.4)}
+footer{text-align:center;color:var(--mut);font-size:.85rem;padding:50px 6vw 40px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.card{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="bg"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div></div>
+
+<nav><div class="logo">ZAVILO</div><a class="btn-s" href="#order">Order a video</a></nav>
+
+<header>
+  <div class="tag">Short 3D animated videos &middot; vertical 9:16</div>
+  <h1>Stories and jokes that people <span>watch to the end</span></h1>
+  <p>I make short 3D animated videos in a Roblox-style look for games and small brands, ready for TikTok, Instagram Reels and YouTube Shorts.</p>
+  <a class="cta" href="#order">See packages</a>
+</header>
+
+<section id="work">
+  <h2>Recent work</h2>
+  <p class="sub">Comedies and story films I wrote, animated and published myself.</p>
+  <div class="grid">
+    <div class="card">
+      <div class="vid"><iframe loading="lazy" src="https://www.youtube.com/embed/z2lm9lN1Efw" title="I Don't Work Here" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+      <h3>I Don't Work Here</h3><p>3D comedy short, 52 s</p>
+    </div>
+    <div class="card">
+      <div class="vid"><iframe loading="lazy" src="https://www.youtube.com/embed/N6FJznjHQ0Q" title="Don't Let Her In" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+      <h3>Don't Let Her In</h3><p>3D story film, 58 s</p>
+    </div>
+    <div class="card">
+      <div class="vid"><div class="soon"><b>Every Friday</b><span>Premieres 2 January, 18:00 (Türkiye)</span></div></div>
+      <h3>Every Friday</h3><p>3D story film</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>How it works</h2>
+  <p class="sub">Simple, and you approve the script before I build anything.</p>
+  <div class="grid steps">
+    <div class="step"><b>Send your idea</b><br><span style="color:var(--mut)">One line, your game or brand name, and the text you want said.</span></div>
+    <div class="step"><b>Approve the script</b><br><span style="color:var(--mut)">I write it and send it to you. Nothing is built before you say yes.</span></div>
+    <div class="step"><b>Get your video</b><br><span style="color:var(--mut)">1080x1920 MP4 with narration or captions, music, sound and a cover image.</span></div>
+  </div>
+</section>
+
+<section id="order">
+  <h2>Packages</h2>
+  <p class="sub">Ordered and paid through Fiverr.</p>
+  <div class="grid">
+    <div class="card in price"><div>15-second short</div><div class="n">$15</div><ul><li>15 s, 1 character</li><li>5 days, 1 revision</li></ul></div>
+    <div class="card in price"><div>30-second short</div><div class="n">$30</div><ul><li>30 s, 2 characters</li><li>5 days, 1 revision</li></ul></div>
+    <div class="card in price"><div>30 s + hook options</div><div class="n">$45</div><ul><li>2 alternative openings</li><li>6 days, 2 revisions</li></ul></div>
+  </div>
+  <p style="margin-top:30px"><a class="cta" style="animation:none" href="https://www.fiverr.com/zavilo_studio/create-a-short-3d-animated-video-for-your-roblox-game-or-brand" target="_blank" rel="noopener">Order on Fiverr</a></p>
+  <p class="note">I use AI-assisted tools and 3D rendering, and every video is scripted, edited and checked by me. No copyrighted characters, music or footage.</p>
+</section>
+
+<section>
+  <h2>Follow</h2>
+  <div class="links">
+    <a href="https://www.youtube.com/@zaviloai" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://www.instagram.com/zavilo.ai" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.tiktok.com/@zavilo.ai" target="_blank" rel="noopener">TikTok</a>
+  </div>
+</section>
+
+<footer>&copy; 2027 ZAVILO</footer>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.card').forEach((c,i)=>{c.style.transitionDelay=(i%3)*.12+'s';io.observe(c)});
+</script>
+</body>
+</html>
