@@ -53,6 +53,17 @@ h2{font-size:clamp(1.6rem,3.6vw,2.4rem);margin-bottom:10px}
 .links{display:flex;flex-wrap:wrap;gap:14px;margin-top:8px}
 .links a{color:var(--txt);text-decoration:none;padding:11px 22px;border:1px solid var(--line);border-radius:99px;background:var(--card);transition:.25s}
 .links a:hover{border-color:var(--c);box-shadow:0 0 22px rgba(91,227,255,.4)}
+.game{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:34px;backdrop-filter:blur(12px);position:relative;overflow:hidden}
+.game::before{content:"";position:absolute;inset:-40%;background:conic-gradient(from 0deg,transparent,rgba(165,107,255,.25),transparent 30%);animation:spin 9s linear infinite}
+.game>*{position:relative}
+@keyframes spin{to{transform:rotate(360deg)}}
+.game h2{margin-bottom:8px}
+.game ul{list-style:none;color:var(--mut);margin:14px 0 24px}
+.game li::before{content:"\2726  ";color:var(--b)}
+.art{aspect-ratio:1;border-radius:20px;display:grid;place-items:center;text-align:center;font-weight:900;font-size:clamp(1.6rem,4vw,2.6rem);line-height:1.1;letter-spacing:.04em;background:radial-gradient(circle at 30% 25%,#5b2fb0,#150a2b 70%);border:1px solid var(--line);animation:bob 5s ease-in-out infinite}
+.art span{background:linear-gradient(90deg,var(--c),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+@keyframes bob{50%{transform:translateY(-10px) rotate(-1.5deg)}}
+@media(max-width:760px){.game{grid-template-columns:1fr;padding:24px}}
 footer{text-align:center;color:var(--mut);font-size:.85rem;padding:50px 6vw 40px}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.card{opacity:1;transform:none}}
 </style>
@@ -108,6 +119,22 @@ footer{text-align:center;color:var(--mut);font-size:.85rem;padding:50px 6vw 40px
   </div>
   <p style="margin-top:30px"><a class="cta" style="animation:none" href="https://www.fiverr.com/zavilo_studio/create-a-short-3d-animated-video-for-your-roblox-game-or-brand" target="_blank" rel="noopener">Order on Fiverr</a></p>
   <p class="note">I use AI-assisted tools and 3D rendering, and every video is scripted, edited and checked by me. No copyrighted characters, music or footage.</p>
+</section>
+
+<section id="game">
+  <div class="game">
+    <div>
+      <h2>Our Roblox game</h2>
+      <p class="sub" style="margin-bottom:0">Smash a Giant is a game I made and published on Roblox.</p>
+      <ul>
+        <li>Fight giant bosses with a hammer</li>
+        <li>Break them piece by piece, then smash the heart</li>
+        <li>6 worlds and 24 hammers</li>
+      </ul>
+      <a class="cta" style="animation:none" href="https://www.roblox.com/games/125211272593252" target="_blank" rel="noopener">Play on Roblox</a>
+    </div>
+    <div class="art"><div>SMASH<br><span>A GIANT</span></div></div>
+  </div>
 </section>
 
 <section>
